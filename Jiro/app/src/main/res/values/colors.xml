@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="fotsy">#FFFFFFFF</color>
+    <color name="mena">#FFFFF00F</color>
+    <color name="manga">#FFFFFFFF</color>
+    <color name="maitso">#FFFFFFFF</color>
+    <color name="mavo">#FFFFFFFF</color>
+</resources>

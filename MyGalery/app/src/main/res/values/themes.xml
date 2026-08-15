@@ -1,0 +1,52 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.RemoteApp" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+    </style>
+
+    <!-- Style ho an'ny bouton numériqe (0-9, List, QView) -->
+    <style name="RemoteButton" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:background">@drawable/remote_button_background</item>
+        <item name="android:layout_margin">4dp</item>
+    </style>
+
+    <!-- Style ho an'ny ImageButton misy text (Vol, Ch) -->
+    <style name="RemoteIconButton" parent="Widget.AppCompat.ImageButton">
+        <item name="android:layout_width">70dp</item>
+        <item name="android:layout_height">70dp</item>
+        <item name="android:background">?android:attr/selectableItemBackground</item>
+        <item name="android:tint">#FFFFFF</item>
+    </style>
+
+    <!-- Style ho an'ny bouton Ok -->
+    <style name="RemoteOkButton" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:layout_width">100dp</item>
+        <item name="android:layout_height">100dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:background">@drawable/remote_ok_background</item>
+    </style>
+
+    <!-- Style ho an'ny bouton zotra (Fleches) -->
+    <style name="RemoteDirectionalButton" parent="Widget.AppCompat.ImageButton">
+        <item name="android:layout_width">60dp</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:background">?android:attr/selectableItemBackground</item>
+        <item name="android:tint">#FFFFFF</item>
+    </style>
+    <!-- Style ho an'ny bouton Settings, Smart, Back, Exit -->
+    <style name="RemoteSettingsButton" parent="Widget.AppCompat.ImageButton">
+        <item name="android:layout_width">50dp</item>
+        <item name="android:layout_height">50dp</item>
+        <item name="android:background">?android:attr/selectableItemBackground</item>
+        <item name="android:tint">#FFFFFF</item>
+    </style>
+
+</resources>

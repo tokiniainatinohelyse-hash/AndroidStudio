@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+    <?xml version="1.0" encoding="utf-8"?>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="8dp"
+        android:background="#212121"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0">
+
+        <!-- Ampahany ambony: Power, Input, Ratio -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnPower"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?android:attr/selectableItemBackground"
+                android:contentDescription="Power"
+                android:src="@drawable/power"
+
+                android:tint="#FF1744" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <ImageButton
+                android:id="@+id/btnRatio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?android:attr/selectableItemBackground"
+                android:contentDescription="Ratio"
+                android:src="@drawable/volume" />
+
+            <View
+                android:layout_width="16dp"
+                android:layout_height="0dp" />
+
+            <ImageButton
+                android:id="@+id/btnInput"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?android:attr/selectableItemBackground"
+                android:contentDescription="Input"
+                android:src="@drawable/ic_input" />
+        </LinearLayout>
+
+        <!-- Ampahany faha-2: Bouton numériqe 0-9 sy List, Q.View -->
+
+        <!-- Ampahany faha-3: Volume, Channel, Mute, sy Fav, Page -->
+        <GridLayout
+            android:layout_width="197dp"
+            android:layout_height="129dp"
+            android:layout_marginBottom="16dp"
+            android:columnCount="3">
+
+            <Button
+                android:id="@+id/btn1"
+                style="@style/RemoteButton"
+                android:layout_width="17dp"
+                android:layout_height="32dp"
+                android:text="1" />
+
+            <Button
+                android:id="@+id/btn2"
+                style="@style/RemoteButton"
+                android:layout_width="28dp"
+                android:layout_height="31dp"
+                android:text="2" />
+
+            <Button
+                android:id="@+id/btn3"
+
+                style="@style/RemoteButton"
+                android:layout_width="26dp"
+                android:layout_height="38dp"
+                android:text="3" />
+
+            <Button
+                android:id="@+id/btn4"
+                style="@style/RemoteButton"
+                android:layout_width="12dp"
+                android:layout_height="20dp"
+                android:text="4" />
+
+            <Button
+                android:id="@+id/btn5"
+                style="@style/RemoteButton"
+                android:layout_width="8dp"
+                android:layout_height="30dp"
+                android:text="5" />
+
+            <Button
+                android:id="@+id/btn6"
+                style="@style/RemoteButton"
+                android:layout_width="20dp"
+                android:layout_height="23dp"
+                android:text="6" />
+
+            <Button
+                android:id="@+id/btn7"
+                style="@style/RemoteButton"
+                android:layout_width="24dp"
+                android:layout_height="22dp"
+                android:text="7" />
+
+            <Button
+                android:id="@+id/btn8"
+                style="@style/RemoteButton"
+                android:layout_width="30dp"
+                android:layout_height="29dp"
+                android:text="8" />
+
+            <Button
+                android:id="@+id/btn9"
+                style="@style/RemoteButton"
+                android:layout_width="27dp"
+                android:layout_height="25dp"
+                android:text="9" />
+
+            <Button
+                android:id="@+id/btnList"
+                style="@style/RemoteButton"
+                android:text="LIST" />
+
+            <Button
+                android:id="@+id/btn0"
+                style="@style/RemoteButton"
+                android:text="0" />
+
+            <Button
+                android:id="@+id/btnQView"
+                style="@style/RemoteButton"
+                android:text="Q.VIEW" />
+        </GridLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageButton
+                    android:id="@+id/btnVolUp"
+                    style="@style/RemoteIconButton"
+                    android:src="@drawable/ic_vol_up" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="VOL"
+                    android:textColor="#FFFFFF" />
+
+                <ImageButton
+                    android:id="@+id/btnVolDown"
+                    style="@style/RemoteIconButton"
+                    android:src="@drawable/ic_vol_down" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageButton
+                    android:id="@+id/btnMute"
+                    style="@style/RemoteIconButton"
+                    android:src="@drawable/ic_mute" />
+
+                <ImageButton
+                    android:id="@+id/btn3d"
+                    style="@style/RemoteIconButton"
+                    android:src="@drawable/ic_3d" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageButton
+                    android:id="@+id/btnChUp"
+                    style="@style/RemoteIconButton"
+                    android:src="@drawable/ic_ch_up" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="CH"
+                    android:textColor="#FFFFFF" />
+
+                <ImageButton
+                    android:id="@+id/btnChDown"
+                    style="@style/RemoteIconButton"
+                    android:src="@drawable/ic_ch_down" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Ampahany faha-4: Smart, Settings, Arrow Keys, sy ny sisa -->
+        <RelativeLayout
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/btnArrowUp"
+                style="@style/RemoteDirectionalButton"
+                layout_centerHorizontal="true"
+                android:src="@drawable/ic_arrow_up" />
+
+            <ImageButton
+                android:id="@+id/btnArrowLeft"
+                style="@style/RemoteDirectionalButton"
+                layout_centerVertical="true"
+                layout_toLeftOf="@id/btnOk"
+                android:src="@drawable/ic_arrow_left" />
+
+            <Button
+                android:id="@+id/btnOk"
+                style="@style/RemoteOkButton"
+                layout_centerInParent="true"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_marginStart="0dp"
+                android:layout_marginTop="55dp"
+                android:text="OK" />
+
+            <ImageButton
+                android:id="@+id/btnArrowRight"
+                style="@style/RemoteDirectionalButton"
+                layout_centerVertical="true"
+                layout_toRightOf="@id/btnOk"
+                android:src="@drawable/ic_arrow_right" />
+
+            <ImageButton
+                android:id="@+id/btnArrowDown"
+                style="@style/RemoteDirectionalButton"
+                layout_below="@id/btnOk"
+                layout_centerHorizontal="true"
+                android:src="@drawable/ic_arrow_down" />
+
+            <ImageButton
+                android:id="@+id/btnSmart"
+                style="@style/RemoteSettingsButton"
+                layout_alignParentLeft="true"
+                layout_alignParentTop="true"
+                android:src="@drawable/ic_smart" />
+
+            <ImageButton
+                android:id="@+id/btnSettings"
+                style="@style/RemoteSettingsButton"
+                layout_alignParentRight="true"
+                layout_alignParentTop="true"
+                android:src="@drawable/ic_settings" />
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                style="@style/RemoteSettingsButton"
+                layout_alignParentBottom="true"
+                layout_alignParentLeft="true"
+                android:src="@drawable/ic_back" />
+
+            <ImageButton
+                android:id="@+id/btnExit"
+                style="@style/RemoteSettingsButton"
+                layout_alignParentBottom="true"
+                layout_alignParentRight="true"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginTop="97dp"
+                android:layout_marginEnd="97dp"
+                android:src="@drawable/ic_exit" />
+
+        </RelativeLayout>
+
+        <!-- Ampahany ambany: Loko -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/colorRed"
+                android:layout_width="24dp"
+                android:layout_height="40dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:background="#FF1744" />
+
+            <View
+                android:id="@+id/colorGreen"
+                android:layout_width="1dp"
+                android:layout_height="40dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:background="#00E676" />
+
+            <View
+                android:id="@+id/colorYellow"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:background="#FFEB3B" />
+
+            <View
+                android:id="@+id/colorBlue"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:background="#2979FF" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
